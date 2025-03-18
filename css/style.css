@@ -1,0 +1,92 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+* {
+    margin: 0;
+    padding: 0;
+    outline: 0;
+    box-sizing: border-box;
+}
+
+.main {
+  width: 1280px;
+  height: 668px;
+  display: flex;
+  background: #F2F8F6;
+  margin: 60px auto;
+}
+
+.main__item, .main__text {
+  width: 100%;
+}
+
+.main__item {
+  position: relative;
+}
+
+.main__border {
+  position: absolute;
+  top: 115.34px;
+  left: 202.33px;
+  width: 446.67px;
+  height: 437.32px;
+  border: 20px solid #3D8455;
+  border-radius: 2px;
+}
+
+.main__background {
+  content: "";
+  width: 446.67px;
+  height: 437.32px;
+  background: #fff;
+  position: absolute;
+  top: 67.28px;
+  left: 169px;
+}
+
+.main__img {
+  position: absolute;
+  top: 18px;
+  left: 315px;
+  height: 576.69px; 
+}
+
+.main__text {
+  padding: 115px 39px 57.33px 75.33px;
+}
+
+.main__title {
+  font: 500 50px/1 "Roboto", sans-serif;
+  text-transform: capitalize;
+  color: #26292E;
+  text-shadow: 0px 4px 4px #26292e47;
+  padding-bottom: 19px;
+}
+
+.main__title_paragraph {
+  font: 400 20px/140% "Roboto", sans-serif;
+  color: #26292E;
+  margin-bottom: 23px;
+}
+
+.main__title_item {
+  display: flex;
+  align-items: center;
+  font: 500 20px/140% "Roboto", sans-serif;
+  color: #26292E;
+  margin-bottom: 13px;
+}
+
+.main__title_text {
+  margin-left: 3px;
+}
+
+.btn {
+  margin-top: 42px;
+  padding: 17px 42.45px 17.6px 43px;
+  font: 500 20px/120% "Roboto", sans-serif;
+  text-transform: uppercase;
+  color: #fff;
+  background: #408858;
+  border-radius: 2px;
+  border: none;
+  cursor: pointer;
+}
