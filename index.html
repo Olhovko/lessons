@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8">
+    <title>Занятие 8</title>
+    <link rel="stylesheet" href="css/style.css" type="text/css">
+  </head>
+  <body>
+    <section class="main">
+      <h2 class="title">Форма заявки на работу в зоопарке</h2>
+      <p class="text">Пожалуйста, заполните форму. Обязательные поля помечены <span class="required">*</span>
+      </p> 
+      <form id="data_sender" action="/">
+        <fieldset class="contacts">
+          <legend class="leg">Контактная информация</legend>
+          <div class="item">
+            <label class="input_field" for="user__name">Имя <span class="required">*</span></label>
+            <input class="elem" id="user__name" type="text" required>
+          </div>
+          <div class="item">
+            <label class="input_field" for="user__number">Телефон</label>
+            <input class="elem" id="user__number" type="tel">
+          </div>
+          <div class="item">
+            <label class="input_field" for="user__email">Email<span class="required">*</span></label>
+            <input class="elem" id="user__email" type="email" required>
+          </div>
+        </fieldset>
+        <fieldset class="personal">
+          <legend class="leg">Персональная информация</legend>
+          <div class="item">
+            <label class="input_field" for="user__age">Возраст<span class="required">*</span></label>
+            <input class="elem" id="user__age" type="number" required>
+            </div>
+          <div class="item">
+            <label class="input_field" for="gender">Пол</label>
+            <select class="elem elem__gender" name="gender" id="gender">
+              <option value="female">Женщина</option>
+              <option value="male">Мужчина</option>
+            </select>
+          </div>
+          <div class="item">
+            <label class="input_field" for="user__quality">Перечислите личные качества</label>
+            <textarea class="elem" name="quality" id="user__quality" rows="5"></textarea>
+          </div>
+        </fieldset>
+        <fieldset class="animals">
+          <legend class="leg">Выберите ваших любимых животных</legend>
+          <div class="item-animal">
+            <label for="zebra">Зебра</label>   
+            <input id="zebra" type="checkbox" name="animal[]" value="zebra">
+          </div>
+          <div class="item-animal">
+            <label for="cat">Кошак</label>
+            <input id="cat" type="checkbox" name="animal[]" value="cat">
+            </div>
+          <div class="item-animal">
+            <label for="anaconda">Анаконда</label>
+            <input id="anaconda" type="checkbox" name="animal[]" value="anaconda">
+          </div>
+          <div class="item-animal">
+            <label for="human">Человек</label>
+            <input id="human" type="checkbox" name="animal[]" value="human">
+          </div>
+          <div class="item-animal">
+            <label for="elephant">Слон</label>
+            <input id="elephant" type="checkbox" name="animal[]" value="elephant">
+          </div>
+          <div class="item-animal">
+            <label for="antelope">Антилопа</label>
+            <input id="antelope" type="checkbox" name="animal[]" value="antelope">
+          </div>
+          <div class="item-animal">
+            <label for="pigeon">Голубь</label>
+            <input id="pigeon" type="checkbox" name="animal[]" value="pigeon">
+          </div>
+          <div class="item-animal">
+            <label for="crab">Краб</label>
+            <input id="crab" type="checkbox" name="animal[]" value="crab">
+          </div>
+        </fieldset>
+        <button type="submit" class="btn" value="Отправить">Отправить информацию</button>
+      </form>
+    </section>
+  </body>
+</html>
