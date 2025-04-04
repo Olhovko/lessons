@@ -1,0 +1,46 @@
+* {
+  margin: 0;
+  padding: 0;
+  outline: 0;
+  border: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: grid;
+  grid-template-columns: 1fr 40%;
+  grid-template-areas: "header header"
+                       "navigation right"
+                       "main right"
+                       "footer footer"; 
+}
+
+.header {
+  grid-area: header;
+  height: 100px;
+  background: #f1f1b3;
+}
+
+.navigation {
+  grid-area: navigation;
+  height: 100px;
+  background: #b5b0f2;
+}
+
+.sidebar {
+  grid-column: 2/3;
+  grid-row: 2/4;
+  background: #a6ddf2;
+}
+
+.main {
+  grid-area: main;
+  height: 400px;
+  background: #f2c4de;
+}
+
+.footer {
+  grid-area: footer;
+  height: 100px;
+  background: #c1f3da;
+}
